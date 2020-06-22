@@ -1,3 +1,5 @@
+
+
 Welcome to the aptamCORE (aptamer Clustering Organizing, Really Efficiently) wiki!
 
 # 概要
@@ -42,7 +44,7 @@ Color セクションでは、塩基の背景色を変更できます。
 <img src="https://github.com/lifematics/aptamCORE/blob/wiki/wiki_images/new.png" width="400px">  
 
 任意の名前を入力し、保存ボタンをクリックしてください。
-ここで入力した **ファイル名（+.db）** という sqlite 用ファイル、および **ファイル名（+.db）+開始時刻** という名前の中間ファイル保存用フォルダが作成されます。
+ここで入力した **ファイル名（.db）** という sqlite 用ファイル、および **ファイル名（.db）-開始時刻** という名前の中間ファイル保存用フォルダが作成されます。
 
 
 
@@ -93,11 +95,11 @@ Color セクションでは、塩基の背景色を変更できます。
 <img src="https://github.com/lifematics/aptamCORE/blob/wiki/wiki_images/information.png" width="400px">  
 
 左の Information ボタンを押すと、処理条件と結果の要約をかくにんすることができます。
- - Processed Sequences：入力になった FASTQ に含まれていた配列の数
- - Accepted Sequences：配列用フィルタを通過した配列の数
- - Rejected Sequences：配列用フィルタを通過できなかった配列の数
+ - Processed Sequences：入力になった FASTQ に含まれていたリードの数
+ - Accepted Sequences：リード用フィルタを通過したリードの数
+ - Rejected Sequences：リード用フィルタを通過できなかったリードの数
  - Accepted Clusters：クラスター用フィルタを通過したクラスターの数
- - Accepted Cluster Sequences：クラスター用フィルタを通過したクラスターに含まれる配列の数
+ - Accepted Cluster Sequences：クラスター用フィルタを通過したクラスターに含まれるリードの数
  - Rejected Clusters：クラスター用フィルタを通過できなかったクラスターの数
  - Rejected Clusters' Sequences：クラスター用フィルタを通過できなかったクラスターに含まれる配列の数
 
