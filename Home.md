@@ -6,7 +6,7 @@ SELEX 法のような、塩基配列の濃縮を目的とした複数回の実�
  - FASTQ ファイルの読み込み
  - クオリティによるフィルタリング、[FLASH2](https://github.com/dstreett/FLASH2) を用いたペアエンドのマージ
  - [CD-HIT-EST](https://github.com/weizhongli/cdhit) を用いたクラスタリング
- - クラスタ内に含まれる配列の確認
+ - クラスター内に含まれる配列の確認
  - リード数をカウントし、棒グラフで可視化
  - ラウンド間の共通クラスターの存在を Venn 図で可視化
 
@@ -62,9 +62,7 @@ Color セクションでは、塩基の背景色を変更できます。
 ペアエンドのデータを入力とする場合は青い四角の下のラジオボタンで変更してください。
 <br><br><br>
 
-<img src="https://github.com/lifematics/aptamCORE/blob/wiki/wiki_images/d_an_d2.png" width="400px">  
-<br>
-<img src="https://github.com/lifematics/aptamCORE/blob/wiki/wiki_images/d_an_d3.png" width="400px">  
+<img src="https://github.com/lifematics/aptamCORE/blob/wiki/wiki_images/paired_dand.png" width="400px">  
 <br>
 順番が違っている場合はドラッグアンドドロップで変更してください。
 <br><br><br>
