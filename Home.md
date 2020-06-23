@@ -3,12 +3,12 @@ Welcome to the aptamCORE (aptamer Clustering Organizing, Really Efficiently) wik
 # 概要
 SELEX 法のような、塩基配列の濃縮を目的とした複数回の実験を行う手法において、NGS により出力された配列データを処理し、可視化するアプリケーションです。
 
-* FASTQ ファイルの読み込み
-* クオリティによるフィルタリング、[FLASH2](https://github.com/dstreett/FLASH2) を用いたペアエンドのマージ
-* [CD-HIT-EST](https://github.com/weizhongli/cdhit) を用いたクラスタリング
-* クラスタ内に含まれる配列の確認
-* リード数をカウントし、棒グラフで可視化
-* 各ラウンドにおける共通クラスターの存在を Venn 図で可視化
+ - FASTQ ファイルの読み込み
+ - クオリティによるフィルタリング、[FLASH2](https://github.com/dstreett/FLASH2) を用いたペアエンドのマージ
+ - [CD-HIT-EST](https://github.com/weizhongli/cdhit) を用いたクラスタリング
+ - クラスタ内に含まれる配列の確認
+ - リード数をカウントし、棒グラフで可視化
+ - 各ラウンドにおける共通クラスターの存在を Venn 図で可視化
 
 という機能があります。
 <br><br><br>
