@@ -44,7 +44,7 @@ Color セクションでは、塩基の背景色を変更できます。
 
 <img src="https://github.com/lifematics/aptamCORE/blob/wiki/wiki_images/new.png" width="400px">  
 <br>
-任意の名前を入力し、保存ボタンをクリックしてください。ここで入力した **ファイル名（.db）** という sqlite 用ファイル、および **ファイル名（.db）-開始時刻** という名前の中間ファイル出力用フォルダが作成されます。
+任意の名前を入力し、保存ボタンをクリックしてください。ここで入力した <b>ファイル名（.db）</b>という sqlite 用ファイル、および<b>ファイル名（.db）-開始時刻</b>という名前の中間ファイル出力用フォルダが作成されます。
 <br><br><br>
 
 <img src="https://github.com/lifematics/aptamCORE/blob/wiki/wiki_images/parameters.png" width="400px">  
@@ -54,7 +54,7 @@ Color セクションでは、塩基の背景色を変更できます。
 
 <img src="https://github.com/lifematics/aptamCORE/blob/wiki/wiki_images/d_an_d.png" width="400px">  
 <br>
-青い四角をクリック、エクスプローラーからドラッグアンドドロップ、File メニューから Add Dataset で、Fastq ファイルを指定してください。fq.gz, fastq.gz, fq.gz, fastq.gz が読み込めます。
+青い四角をクリック、エクスプローラーからドラッグアンドドロップ、File メニューから Add Dataset で、Fastq ファイルを指定してください。.fq.gz、.fastq.gz、.fq、.fastq が読み込めます。
 <br><br><br>
 
 <img src="https://github.com/lifematics/aptamCORE/blob/wiki/wiki_images/paired_end.png" width="400px">  
