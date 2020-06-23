@@ -130,6 +130,7 @@ Paired End のデータを使用した場合にのみ表示されるデータ
 <img src="https://github.com/lifematics/aptamCORE/blob/wiki/wiki_images/compare.png" width="400px">  
 <br>
 左の Compare ボタンを押すと、ラウンドごとのクラスターの大きさを一覧することができます。ラジオボタンで、棒グラフに使用する値の変更ができます。
+
  - Cluster Representative：クラスターの代表配列を走査し、そのクラスターに含まれる全配列数を使用します。
  - Cluster Members：クラスターを構成する全配列を走査し、ある配列が含まれるクラスター内に含まれる全配列数を使用します。
  - Sequences：ある配列の数そのものを使用します。
