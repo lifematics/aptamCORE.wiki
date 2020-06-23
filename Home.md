@@ -1,100 +1,97 @@
-
-
 Welcome to the aptamCORE (aptamer Clustering Organizing, Really Efficiently) wiki!
 
 # 概要
-SELEX 法のような、塩基配列の濃縮を目的とした複数回の実験を行うプロトコルにおいて、NGS により出力された配列データを処理し、可視化するアプリケーション。
+SELEX 法のような、塩基配列の濃縮を目的とした複数回の実験を行う手法において、NGS により出力された配列データを処理し、可視化するアプリケーションです。
 
 * FASTQ ファイルの読み込み
-* クオリティによるフィルタリング、FLASH2 を用いたペアエンドのマージ
-* CD-HIT-EST を用いたクラスタリング
+* クオリティによるフィルタリング、[FLASH2](https://github.com/dstreett/FLASH2) を用いたペアエンドのマージ
+* [CD-HIT-EST](https://github.com/weizhongli/cdhit) を用いたクラスタリング
 * クラスタ内に含まれる配列の確認
 * リード数をカウントし、棒グラフで可視化
 * 各ラウンドにおける共通クラスターの存在を Venn 図で可視化
 
+という機能があります。
+<br><br><br>
 
 # 使用法
 
 ## 設定の変更
 <img src="https://github.com/lifematics/aptamCORE/blob/wiki/wiki_images/settings.png" width="400px">
-
+<br>
 メニュー左の aptamCORE をクリックし、プルダウンメニューから Settings をクリックしてください。
-
+<br><br><br>
 
 <img src="https://github.com/lifematics/aptamCORE/blob/wiki/wiki_images/preferences_views.png" width="400px">  
-
+<br>
 Views セクションではテーブルに表示されるカラムの選択や、配列数の変更を行えます。
-
+<br><br><br>
 
 <img src="https://github.com/lifematics/aptamCORE/blob/wiki/wiki_images/preferences_compare.png" width="400px">  
-
-Compare セクションでは、Compare 画面において表示されるグラフの数を変更できます。
+<br>
+Compare セクションでは、Compare 画面において使用される値の種類（純粋な数か、割合か）および表示されるグラフの数や大きさを変更できます。
+<br><br><br>
 
 <img src="https://github.com/lifematics/aptamCORE/blob/wiki/wiki_images/preferences_color.png" width="400px">  
-
+<br>
 Color セクションでは、塩基の背景色を変更できます。
-
-
+<br><br><br>
+  
 ## 解析
 <img src="https://github.com/lifematics/aptamCORE/blob/wiki/wiki_images/home.png" width="400px">  
-
+<br>
 開始画面で New Analysis をクリックしてください。
-
+<br><br><br>
 
 <img src="https://github.com/lifematics/aptamCORE/blob/wiki/wiki_images/new.png" width="400px">  
-
+<br>
 任意の名前を入力し、保存ボタンをクリックしてください。
-ここで入力した **ファイル名（.db）** という sqlite 用ファイル、および **ファイル名（.db）-開始時刻** という名前の中間ファイル保存用フォルダが作成されます。
-
-
+ここで入力した **ファイル名（.db）** という sqlite 用ファイル、および **ファイル名（.db）-開始時刻** という名前の中間ファイル出力用フォルダが作成されます。
+<br><br><br>
 
 <img src="https://github.com/lifematics/aptamCORE/blob/wiki/wiki_images/parameters.png" width="400px">  
-
+<br>
 解析条件を設定してください。Save As Preset ボタンで、現在入力中のパラメータを保存できます。default という名前で保存すると、毎回開始時に読み込まれます。
-
+<br><br><br>
 
 <img src="https://github.com/lifematics/aptamCORE/blob/wiki/wiki_images/d_an_d.png" width="400px">  
-
+<br>
 青い四角をクリック、エクスプローラーからドラッグアンドドロップ、File メニューから Add Dataset で、Fastq ファイルを指定してください。fq.gz, fastq.gz, fq.gz, fastq.gz が読み込めます。
-
-
+<br><br><br>
 
 <img src="https://github.com/lifematics/aptamCORE/blob/wiki/wiki_images/paired_end.png" width="400px">  
-
+<br>
 ペアエンドのデータを入力とする場合は青い四角の下のラジオボタンで変更してください。
-
-
+<br><br><br>
 
 <img src="https://github.com/lifematics/aptamCORE/blob/wiki/wiki_images/d_an_d2.png" width="400px">  
+<br>
 <img src="https://github.com/lifematics/aptamCORE/blob/wiki/wiki_images/d_an_d3.png" width="400px">  
-
+<br>
 順番が違っている場合はドラッグアンドドロップで変更してください。
-
-
+<br><br><br>
 
 <img src="https://github.com/lifematics/aptamCORE/blob/wiki/wiki_images/d_an_d4.png" width="400px">  
-
+<br>
 ファイルを全部指定し終わったら、左の Analyze ボタンを押してください。
-
-
+<br><br><br>
 
 <img src="https://github.com/lifematics/aptamCORE/blob/wiki/wiki_images/analyzing.png" width="400px">  
-
+<br>
 計算が始まります。
-
-
+<br><br><br>
 
 <img src="https://github.com/lifematics/aptamCORE/blob/wiki/wiki_images/result.png" width="400px">  
-
-このような画面になると正常に処理が完了しています。何も表示されない場合、パラメータの設定を見直してください。回転の画面から変化しない場合は、どこかでエラーが起きている可能性があります（何のエラーメッセージもない場合、状況説明等を添えて Issues に問題を投稿してください）。
-
+<br>
+このような画面になると正常に処理が完了しています。何も表示されない場合、パラメータの設定を見直してください。回転の画面から変化しない場合は、どこかでエラーが起きている可能性があります（何のエラーメッセージもない場合、状況説明等を添えて Issues に問題を投稿していただけると、解決できるかもしれません）。
+<br><br><br>
 
 ## 結果の確認
 
 ### Information パネル
 <img src="https://github.com/lifematics/aptamCORE/blob/wiki/wiki_images/information.png" width="400px">  
+<br>
+左の Information ボタンを押すと、処理条件と結果の要約を確認することができます。項目が示す内容は以下の通りです。
 
-左の Information ボタンを押すと、処理条件と結果の要約をかくにんすることができます。
  - Processed Sequences：入力になった FASTQ に含まれていたリードの数
  - Accepted Sequences：リード用フィルタを通過したリードの数
  - Rejected Sequences：リード用フィルタを通過できなかったリードの数
@@ -102,48 +99,48 @@ Color セクションでは、塩基の背景色を変更できます。
  - Accepted Cluster Sequences：クラスター用フィルタを通過したクラスターに含まれるリードの数
  - Rejected Clusters：クラスター用フィルタを通過できなかったクラスターの数
  - Rejected Clusters' Sequences：クラスター用フィルタを通過できなかったクラスターに含まれる配列の数
-
+<br>
 Paired End のデータを使用した場合にのみ表示されるデータ
- - Merged Fastq：中間ファイル出力フォルダ以下にできる、マージ後の FASTQ
+
+ - Merged Fastq：中間ファイル出力用フォルダ以下にできる、マージ後の FASTQ
  - Fastq File1：マージに使用された FORWARD リードの FASTQ
  - Fastq File2：マージに使用された REVERSE リードの FASTQ
  - Merged Reads：マージされたリードの数
  - Not Merged Reads (Forward)：マージされなかった FORWARD リードの数
  - Not Merged Reads (Reverse)：マージされなかった REVERSE リードの数
-
-
-
-
+<br><br><br>
 
 ### Families パネル
 <img src="https://github.com/lifematics/aptamCORE/blob/wiki/wiki_images/families_member.png" width="400px">  
-
-左の Families ボタンを押すと、クラスターを代表する配列を確認することができます。左上の members ラジオボタンをオンにすると、クラスター内の他の配列が確認できます。
-
-
+<br>
+左の Families ボタンを押すと、クラスターを代表する配列を確認することができます。左上の Member ラジオボタンをオンにすると、クラスター内の他の配列が確認できます。
+<br><br><br>
 
 <img src="https://github.com/lifematics/aptamCORE/blob/wiki/wiki_images/families_compare.png" width="400px">  
-
-左上の Compare ラジオボタンをオンにすると、ラウンドごとのクラスターの大きさを確認することができます。Comprare パネルの情報も参照して下さい。
-
+<br>
+左上の Compare ラジオボタンをオンにすると、ラウンドごとのクラスターの大きさを確認することができます。Compare パネルの情報も参照して下さい。
+<br><br><br>
 
 ### Sequences パネル
 <img src="https://github.com/lifematics/aptamCORE/blob/wiki/wiki_images/sequences.png" width="400px">  
-
-左の Sequences ボタンを押すと、各ラウンド（FASTQ ファイル）に含まれる配列を確認できます。ラウンドごとの配列数を確認することもできます。Comprare パネルの情報も参照して下さい。
-
+<br>
+左の Sequences ボタンを押すと、各ラウンド（FASTQ ファイル）に含まれる配列を確認できます。ラウンドごとの配列数を確認することもできます。Compare パネルの情報も参照して下さい。
+<br><br><br>
 
 ### Compare パネル
 <img src="https://github.com/lifematics/aptamCORE/blob/wiki/wiki_images/compare.png" width="400px">  
-
+<br>
 左の Compare ボタンを押すと、ラウンドごとのクラスターの大きさを一覧することができます。ラジオボタンで、棒グラフに使用する値の変更ができます。
  - Cluster Representative：クラスターの代表配列を走査し、そのクラスターに含まれる全配列数を使用します。
  - Cluster Members：クラスターを構成する全配列を走査し、ある配列が含まれるクラスター内に含まれる全配列数を使用します。
- - Sequences：ある配列の数を使用します。
-
-
+ - Sequences：ある配列の数そのものを使用します。
+<br><br><br>
 
 ### Venn パネル
 <img src="https://github.com/lifematics/aptamCORE/blob/wiki/wiki_images/compare.png" width="400px">  
-
+<br>
 左の Venn ボタンを押すと、各ラウンド（FASTQ ファイル）において、同じクラスターが存在するか、存在しないかを示す Venn 図を表示します。現在代表配列のみを比較しています。具体的にどのようなクラスターが含まれるかは Export して確認します。
+<br><br><br>
+
+## 備考
+ - 外部アプリケーションに使用されたオプションは中間ファイル出力用フォルダ内の system.log 内に出力されています。
