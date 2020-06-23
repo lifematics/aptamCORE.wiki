@@ -28,7 +28,7 @@ Views セクションではテーブルに表示されるカラムの選択や�
 
 <img src="https://github.com/lifematics/aptamCORE/blob/wiki/wiki_images/preferences_compare.png" width="400px">  
 <br>
-Compare セクションでは、Compare 画面において使用される値の種類（純粋な数か、割合か）および表示されるグラフの数や大きさを変更できます。
+Compare セクションでは、Compare 画面において使用される値の種類（数か割合か）および表示されるグラフの数や大きさを変更できます。
 <br><br><br>
 
 <img src="https://github.com/lifematics/aptamCORE/blob/wiki/wiki_images/preferences_color.png" width="400px">  
