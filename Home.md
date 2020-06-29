@@ -135,7 +135,7 @@ Paired End のデータを使用した場合にのみ表示されるデータ
 <br><br><br>
 
 ### Venn パネル
-<img src="https://github.com/lifematics/aptamCORE/blob/wiki/wiki_images/compare.png" width="400px">  
+<img src="https://github.com/lifematics/aptamCORE/blob/wiki/wiki_images/venn.png" width="400px">  
 <br>
 左の Venn ボタンを押すと、各ラウンド（FASTQ ファイル）において、同じクラスターが存在するか、存在しないかを示す Venn 図を表示します。現在代表配列のみを比較しています。具体的にどのようなクラスターが含まれるかは Export して確認します。
 <br><br><br>
