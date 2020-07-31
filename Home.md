@@ -111,6 +111,9 @@ Paired End のデータを使用した場合にのみ表示されるデータ
 <img src="https://github.com/lifematics/aptamCORE/blob/wiki/wiki_images/families_member.png" width="400px">  
 <br>
 左の Families ボタンを押すと、クラスターを代表する配列を確認することができます。左上の Member ラジオボタンをオンにすると、クラスター内の他の配列が確認できます。
+<br>
+Export ボタンから、表示している内容を CSV もしくは FASTA ファイルで出力できます。ファイル保存ダイアログのプルダウンメニューから選択してください。
+FASTA ファイルは、表示されている配列のコピーを、クラスターに含まれているリード数分出力します。アラインメントはされていないので、Clustal Omega 等でアラインしてください。
 <br><br><br>
 
 <img src="https://github.com/lifematics/aptamCORE/blob/wiki/wiki_images/families_compare.png" width="400px">  
