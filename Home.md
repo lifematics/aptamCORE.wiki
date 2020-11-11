@@ -54,7 +54,7 @@ Color セクションでは、塩基の背景色を変更できます。
  - Maximum Head Sequence Error：5' 側のプライマーのアラインメント（Needleman-Wunsh）のプライマー終端までのミスマッチ及びギャップ数がこの値以上であると、そのリードは除外されます。
  - Complementary of Reverse Primer (5' to 3')：3' 側のプライマーを指定してください。
  - Maximum Tail Sequence Error：3' 側のプライマーのアラインメント（Needleman-Wunsh）のプライマー終端までのミスマッチ及びギャップ数がこの値以上であると、そのリードは除外されます。
- - Similarity Criteria：クラスター化する際の配列の一致率を指定してください。(cd-hit-est の -c オプションに与える値の 100 倍)
+ - Similarity Criteria：クラスター化する際の配列の一致率を指定してください。(cd-hit-est の -c オプションに与える値の 100 倍) **80 未満も設定できますが、cd-hit-est がサポートしている値は 80 (75 ですが、aptamCORE の他の制限で 80 になっています)が最小値です。**
  - Cluster Size Criteria：クラスター化されたリードの数がこの値未満であると、そのクラスター及びクラスターに含まれるリードは除外されます。
  - Cluster Complementary Sequences：相補的配列も同じクラスターに含みたい場合オンにしてください。
 <br><br><br>
