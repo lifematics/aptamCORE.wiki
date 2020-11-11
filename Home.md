@@ -51,9 +51,9 @@ Color セクションでは、塩基の背景色を変更できます。
  - Max Low Quality Elements：Low Quality Element がこの値以上であると、そのリードは除外されます。プライマーの塩基も考慮されます。
  - Length of Variable：プライマーを除いたリードの長さがこの値の範囲に含まれない（未満、より大きい）場合、そのリードは除外されます。
  - Forward Primer (5' to 3')：5' 側のプライマーを指定してください。
- - Maximum Head Sequence Error：5' 側のプライマーのアラインメント（Needleman-Wunsh）のプライマー側の終端までのミスマッチ及びギャップ数がこの値以上であると、そのリードは除外されます。
+ - Maximum Head Sequence Error：5' 側のプライマーのアラインメント（Needleman-Wunsh）のプライマー終端までのミスマッチ及びギャップ数がこの値以上であると、そのリードは除外されます。
  - Complementary of Reverse Primer (5' to 3')：3' 側のプライマーを指定してください。
- - Maximum Tail Sequence Error：3' 側のプライマーのアラインメント（Needleman-Wunsh）のプライマー側の終端までのミスマッチ及びギャップ数がこの値以上であると、そのリードは除外されます。
+ - Maximum Tail Sequence Error：3' 側のプライマーのアラインメント（Needleman-Wunsh）のプライマー終端までのミスマッチ及びギャップ数がこの値以上であると、そのリードは除外されます。
  - Similarity Criteria：クラスター化する際の配列の一致率を指定してください。(cd-hit-est の -c オプションに与える値の 100 倍)
  - Cluster Size Criteria：クラスター化されたリードの数がこの値未満であると、そのクラスター及びクラスターに含まれるリードは除外されます。
  - Cluster Complementary Sequences：相補的配列も同じクラスターに含みたい場合オンにしてください。
