@@ -45,6 +45,18 @@ Color セクションでは、塩基の背景色を変更できます。
 <img src="https://github.com/lifematics/aptamCORE/blob/wiki/wiki_images/new.png" width="400px">  
 <br>
 任意の名前を入力し、保存ボタンをクリックしてください。ここで入力した <b>ファイル名（.db）</b>という sqlite 用ファイル、および<b>ファイル名（.db）-開始時刻</b>という名前の中間ファイル出力用フォルダが作成されます。
+
+### 設定できる条件
+ - Quality Criteria：塩基のクオリティがこの値未満であると、Low Quality Element とみなします。
+ - Max Low Quality Elements：Low Quality Element がこの値以上であると、そのリードは除外されます。プライマーの塩基も考慮されます。
+ - Length of Variable：プライマーを除いたリードの長さがこの値の範囲に含まれない（未満、より大きい）場合、そのリードは除外されます。
+ - Forward Primer (5' to 3')：5' 側のプライマーを指定してください。
+ - Maximum Head Sequence Error：5' 側のプライマーのアラインメント（Needleman-Wunsh）のプライマー側の終端までのミスマッチ及びギャップ数がこの値以上であると、そのリードは除外されます。
+ - Complementary of Reverse Primer (5' to 3')：3' 側のプライマーを指定してください。
+ - Maximum Tail Sequence Error：3' 側のプライマーのアラインメント（Needleman-Wunsh）のプライマー側の終端までのミスマッチ及びギャップ数がこの値以上であると、そのリードは除外されます。
+ - Similarity Criteria：クラスター化する際の配列の一致率を指定してください。(cd-hit-est の -c オプションに与える値の 100 倍)
+ - Cluster Size Criteria：クラスター化されたリードの数がこの値未満であると、そのクラスター及びクラスターに含まれるリードは除外されます。
+ - Cluster Complementary Sequences：相補的配列も同じクラスターに含みたい場合オンにしてください。
 <br><br><br>
 
 <img src="https://github.com/lifematics/aptamCORE/blob/wiki/wiki_images/parameters.png" width="400px">  
