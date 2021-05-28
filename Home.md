@@ -46,12 +46,12 @@ Copy and Go Button の Check ボックスを Check してください。
   
 <img src="https://github.com/lifematics/aptamCORE/blob/wiki/wiki_images/copyandgo_url.png" width="400px">  
 <br>
-Url を 5 つまで登録できます。
+Copy and Go セクションに URL を設定してください。5 つまで設定できます。
 <br><br><br>
   
 <img src="https://github.com/lifematics/aptamCORE/blob/wiki/wiki_images/copyandgo_families.png" width="400px">  
 <br>
-ボタンをクリックすると、OS に登録されたブラウザで設定した URL が開きますので、<b>ページ内のテキストボックスに右クリックや CTRL+V を用いてペーストしてください。（自動で挿入はされません）</b>
+ボタンをクリックすると、OS に登録されたブラウザで、設定した URL が開きますので、<b>ページ内のテキストボックスに右クリックや CTRL+V を用いてペーストしてください。（自動で挿入はされません）</b>
 <br><br><br>
   
 
