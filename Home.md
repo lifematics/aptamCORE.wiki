@@ -35,7 +35,26 @@ Compare セクションでは、Compare 画面において使用される値の�
 <br>
 Color セクションでは、塩基の背景色を変更できます。
 <br><br><br>
+
+### Copy and Go 機能
+各種 Web サービスへのスムーズなアクセスを実現する機能です。対象の配列をクリップボードに保存し、特定の URL のページを開きます。<br>
+
+<img src="https://github.com/lifematics/aptamCORE/blob/wiki/wiki_images/view_copyandgo.png" width="400px">  
+<br>
+Copy and Go Button の Check ボックスを Check してください。
+<br><br><br>
   
+<img src="https://github.com/lifematics/aptamCORE/blob/wiki/wiki_images/copyandgo_url.png" width="400px">  
+<br>
+Url を 5 つまで登録できます。
+<br><br><br>
+  
+<img src="https://github.com/lifematics/aptamCORE/blob/wiki/wiki_images/copyandgo_families.png" width="400px">  
+<br>
+ボタンをクリックすると、OS に登録されたブラウザで設定した URL が開きますので、<b>ページ内のテキストボックスに右クリックや CTRL+V を用いてペーストしてください。（自動で挿入はされません）</b>
+<br><br><br>
+  
+
 ## 解析
 <img src="https://github.com/lifematics/aptamCORE/blob/wiki/wiki_images/home.png" width="400px">  
 <br>
